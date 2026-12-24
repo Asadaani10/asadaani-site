@@ -1,31 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>
+var m = location.pathname.match(/^\/(?:articles\/)?(so\/)?(article-[a-z0-9-]+?)(\.html)?\/?$/);
+if (m) location.replace("/articles/" + (m[1] || "en/") + m[2] + ".html");
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Page Not Found — Asadaani</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<link rel="icon" type="image/svg+xml" href="images/icon-badge.svg">
-<link rel="apple-touch-icon" href="images/favicon-180.png">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="icon" type="image/svg+xml" href="/images/icon-badge.svg">
+<link rel="apple-touch-icon" href="/images/favicon-180.png">
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap nav">
-    <a href="index.html" class="brand"><img src="images/logo-horizontal-light.svg" alt="Asadaani" height="34"></a>
+    <a href="/index.html" class="brand"><img src="/images/logo-horizontal-light.svg" alt="Asadaani" height="34"></a>
     <nav>
       <ul class="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="reviews.html">Hosting Reviews</a></li>
-        <li><a href="articles.html">Articles</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="/index.html" class="active">Home</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/reviews.html">Hosting Reviews</a></li>
+        <li><a href="/articles.html">Articles</a></li>
+        <li><a href="/contact.html">Contact</a></li>
       </ul>
     </nav>
     <div class="nav-cta">
-      <a href="reviews.html" class="btn btn-primary btn-sm">Best Hosting 2026</a>
+      <a href="/reviews.html" class="btn btn-primary btn-sm">Best Hosting 2026</a>
       <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
     </div>
   </div>
@@ -37,8 +41,8 @@
     <h1>This page moved, or never existed.</h1>
     <p style="max-width:420px;margin:0 auto 28px">Try the homepage, or jump straight to the hosting comparison.</p>
     <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
-      <a href="index.html" class="btn btn-primary">Back to homepage</a>
-      <a href="reviews.html" class="btn btn-outline">Hosting comparison</a>
+      <a href="/index.html" class="btn btn-primary">Back to homepage</a>
+      <a href="/reviews.html" class="btn btn-outline">Hosting comparison</a>
     </div>
   </div>
 </section>

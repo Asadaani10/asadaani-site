@@ -54,13 +54,12 @@
             <div class="hero-pick-host">
               <div>
                 <div class="hero-pick-name">Hostinger</div>
-                <div class="host-stars">★★★★★ 4.8/5</div>
               </div>
               <div class="hero-pick-price" data-price-id="hostinger">
                 <span data-price-value>$2.49</span><span>/mo</span>
               </div>
             </div>
-            <p class="hero-pick-note">Fastest average load time in our tests, with the smallest gap between intro and renewal pricing.</p>
+            <p class="hero-pick-note">A budget-friendly option for beginners. Compare intro and renewal prices before you buy.</p>
             <a href="https://www.hostg.xyz/aff_c?offer_id=6&aff_id=109254" class="btn btn-primary btn-block" target="_blank" rel="sponsored nofollow noopener">View Hostinger offer →</a>
           </div>
 
@@ -69,7 +68,6 @@
             <div class="hero-pick-host">
               <div>
                 <div class="hero-pick-name">Bluehost</div>
-                <div class="host-stars">★★★★☆ 4.3/5</div>
               </div>
               <div class="hero-pick-price"><span>$2.95</span><span>/mo*</span></div>
             </div>
@@ -82,7 +80,6 @@
             <div class="hero-pick-host">
               <div>
                 <div class="hero-pick-name">HostGator</div>
-                <div class="host-stars">★★★★☆ 4.1/5</div>
               </div>
               <div class="hero-pick-price"><span>$2.75</span><span>/mo*</span></div>
             </div>
@@ -95,7 +92,6 @@
             <div class="hero-pick-host">
               <div>
                 <div class="hero-pick-name">DreamHost</div>
-                <div class="host-stars">Web &amp; WordPress hosting</div>
               </div>
               <div class="hero-pick-price" data-price-id="dreamhost">
                 <span data-price-value>$2.89</span><span>/mo</span>
@@ -110,7 +106,6 @@
             <div class="hero-pick-host">
               <div>
                 <div class="hero-pick-name">Hosting.com</div>
-                <div class="host-stars">Performance-oriented hosting</div>
               </div>
               <div class="hero-pick-price"><span>$2.99</span><span>/mo*</span></div>
             </div>
@@ -123,7 +118,6 @@
             <div class="hero-pick-host">
               <div>
                 <div class="hero-pick-name">Namecheap</div>
-                <div class="host-stars">Domains &amp; website services</div>
               </div>
               <div class="hero-pick-price"><span>$2.28</span><span>/mo*</span></div>
             </div>
@@ -174,39 +168,12 @@
     <div class="section-head">
       <div>
         <span class="eyebrow">Latest</span>
-        <h2>Fresh off the test bench</h2>
+        <h2>Latest articles</h2>
       </div>
       <a href="articles.html" class="btn btn-outline btn-sm">View all articles →</a>
     </div>
-    <div class="grid grid-3">
-      <a href="article-hosting-guide.html" class="article-card">
-        <div class="article-thumb"><span class="cat">HOSTING</span></div>
-        <div class="article-body">
-          <div class="article-meta"><span>Aug 2026</span><span>·</span><span>7 min read</span></div>
-          <h3>How to choose web hosting in 2026 (without falling for marketing specs)</h3>
-          <p>A practical framework for picking a host based on what actually affects your site — not the numbers on the pricing page.</p>
-          <span class="read-more">Read article →</span>
-        </div>
-      </a>
-      <a href="article-cloudflare-pages.html" class="article-card">
-        <div class="article-thumb alt3"><span class="cat">TECH NOTES</span></div>
-        <div class="article-body">
-          <div class="article-meta"><span>Aug 2026</span><span>·</span><span>6 min read</span></div>
-          <h3>Deploying a static site to Cloudflare Pages: the 10-minute setup</h3>
-          <p>A no-nonsense walkthrough for getting a lightweight HTML/CSS site live on Cloudflare's free tier.</p>
-          <span class="read-more">Read article →</span>
-        </div>
-      </a>
-      <a href="reviews.html" class="article-card">
-        <div class="article-thumb alt2"><span class="cat">COMPARISON</span></div>
-        <div class="article-body">
-          <div class="article-meta"><span>Updated Aug 2026</span></div>
-          <h3>Bluehost vs Hostgator vs Hostinger — the full comparison</h3>
-          <p>Pricing, renewal traps, real speed tests, and who each host actually makes sense for.</p>
-          <span class="read-more">See the comparison →</span>
-        </div>
-      </a>
-    </div>
+    <div class="grid grid-3" id="article-list" data-limit="3"></div>
+    
   </div>
 </section>
 
@@ -229,7 +196,7 @@
 
       <div class="host-card featured">
         <span class="host-badge">Popular choice</span>
-        <div class="host-top"><div><div class="host-name">Hostinger</div><div class="host-stars">Beginner-friendly hosting</div></div></div>
+        <div class="host-top"><div><div class="host-name">Hostinger</div></div></div>
         <div class="host-specs">
           <div class="host-spec"><div class="k">Good for</div><div class="v">Blogs & small sites</div></div>
           <div class="host-spec"><div class="k">Type</div><div class="v">Web & WordPress</div></div>
@@ -239,7 +206,7 @@
       </div>
 
       <div class="host-card">
-        <div class="host-top"><div><div class="host-name">Bluehost</div><div class="host-stars">WordPress-focused hosting</div></div></div>
+        <div class="host-top"><div><div class="host-name">Bluehost</div></div></div>
         <div class="host-specs">
           <div class="host-spec"><div class="k">Good for</div><div class="v">WordPress beginners</div></div>
           <div class="host-spec"><div class="k">Type</div><div class="v">Web & WordPress</div></div>
@@ -249,7 +216,7 @@
       </div>
 
       <div class="host-card">
-        <div class="host-top"><div><div class="host-name">HostGator</div><div class="host-stars">Traditional shared hosting</div></div></div>
+        <div class="host-top"><div><div class="host-name">HostGator</div></div></div>
         <div class="host-specs">
           <div class="host-spec"><div class="k">Good for</div><div class="v">Small websites</div></div>
           <div class="host-spec"><div class="k">Type</div><div class="v">Shared & WordPress</div></div>
@@ -259,7 +226,7 @@
       </div>
 
       <div class="host-card">
-        <div class="host-top"><div><div class="host-name">DreamHost</div><div class="host-stars">Web & WordPress hosting</div></div></div>
+        <div class="host-top"><div><div class="host-name">DreamHost</div></div></div>
         <div class="host-specs">
           <div class="host-spec"><div class="k">Good for</div><div class="v">Long-term projects</div></div>
           <div class="host-spec"><div class="k">Type</div><div class="v">Shared, VPS & more</div></div>
@@ -269,7 +236,7 @@
       </div>
 
       <div class="host-card">
-        <div class="host-top"><div><div class="host-name">Hosting.com</div><div class="host-stars">Performance-oriented hosting</div></div></div>
+        <div class="host-top"><div><div class="host-name">Hosting.com</div></div></div>
         <div class="host-specs">
           <div class="host-spec"><div class="k">Good for</div><div class="v">Growing websites</div></div>
           <div class="host-spec"><div class="k">Type</div><div class="v">Multiple hosting services</div></div>
@@ -279,7 +246,7 @@
       </div>
 
       <div class="host-card">
-        <div class="host-top"><div><div class="host-name">Namecheap</div><div class="host-stars">Domains & website services</div></div></div>
+        <div class="host-top"><div><div class="host-name">Namecheap</div></div></div>
         <div class="host-specs">
           <div class="host-spec"><div class="k">Good for</div><div class="v">Domains & starter sites</div></div>
           <div class="host-spec"><div class="k">Type</div><div class="v">Domains, hosting & email</div></div>
@@ -350,6 +317,8 @@
   </div>
 </footer>
 
+<script src="/js/articles-data.js"></script>
+<script src="/js/articles-list.js"></script>
 <script src="js/main.js"></script>
 <script src="js/pricing.js"></script>
 <script src="js/hero-carousel.js"></script>

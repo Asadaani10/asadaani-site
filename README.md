@@ -38,7 +38,6 @@ js/main.js                    Mobile nav, article filter, form UX — no depende
 ## Before you publish — checklist
 
 - [ ] Replace all `href="#"` affiliate links with your real tracking links (Bluehost/Hostgator/Hostinger affiliate URLs).
-- [ ] Replace sample speed/uptime numbers in the homepage scoreboard and `reviews.html` comparison table with your own measured results.
 - [ ] Duplicate `review-hostinger.html` to create `review-bluehost.html` and `review-hostgator.html`, and link them from `reviews.html` and the footer (currently pointing to `reviews.html#bluehost` / `#hostgator` as placeholders).
 - [ ] Update `hello@asadaani.com` to your real inbox.
 - [ ] Have the disclosure wording on `disclosure.html` checked against current FTC endorsement guidance (or your local regulator) — the included text is a solid starting point, not legal advice.
@@ -55,3 +54,5 @@ This is a static site, so `contact.html`'s form and the newsletter form on `inde
 ## Editing content
 
 Every page is plain HTML — open in any editor, find the text, change it. There's no CMS or templating, so shared elements (nav, footer) are repeated in each file; update those in each page when they change, or convert to a static site generator later if the page count grows significantly.
+
+See HOW-TO-PUBLISH.md to add articles.
