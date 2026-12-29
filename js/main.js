@@ -41,14 +41,18 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  // Contact form (static site — no backend by default)
+  // Contact form: opens the visitor's email app with the message filled in
   var contactForm = document.querySelector('.simple-form[data-contact]');
   if (contactForm) {
     contactForm.addEventListener('submit', function (e) {
       e.preventDefault();
+      var f = contactForm.elements;
+      var subject = 'Website message from ' + f.namedItem('name').value;
+      var body = f.namedItem('message').value + '\n\nFrom: ' + f.namedItem('name').value + ' (' + f.namedItem('email').value + ')';
+      window.location.href = 'mailto:info@asadaani.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       var note = document.getElementById('form-note');
       if (note) {
-        note.textContent = 'This form needs a backend (e.g. Cloudflare Pages Functions or a service like Formspree) to actually send messages — see the README.';
+        note.textContent = 'Your email app should open. Press Send there. If nothing opens, email info@asadaani.com.';
         note.style.display = 'block';
       }
     });
