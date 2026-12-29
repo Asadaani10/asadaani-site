@@ -8,3 +8,5 @@
 
 The Articles page and the homepage update by themselves.
 Affiliate links need `rel="sponsored nofollow noopener"`, and Amazon articles need the Associate statement.
+5. Add the new page(s) to `sitemap.xml`, without `.html` in the address:
+   `<url><loc>https://asadaani.com/articles/en/article-your-topic</loc></url>`
