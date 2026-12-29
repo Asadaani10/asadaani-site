@@ -48,10 +48,30 @@
 </section>
 
 <section class="section">
-  <div class="wrap prose">
-    <div class="callout">
-      <h3>Email us</h3>
-      <p>Reach us at <a href="mailto:info@asadaani.com" style="color:var(--indigo);font-weight:700">info@asadaani.com</a></p>
+  <div class="wrap two-col">
+    <div>
+      <form class="simple-form" data-contact>
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <p id="form-note" style="display:none;font-size:13px;color:var(--slate-light)"></p>
+      </form>
+    </div>
+    <div>
+      <div class="callout">
+        <h3>Prefer email?</h3>
+        <p>Reach us directly at <a href="mailto:info@asadaani.com" style="color:var(--indigo);font-weight:700">info@asadaani.com</a></p>
+      </div>
     </div>
   </div>
 </section>
