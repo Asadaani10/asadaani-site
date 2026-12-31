@@ -1,6 +1,16 @@
 // To publish: copy one { ... } block, paste it at the TOP, and edit it.
 window.ARTICLES = [
   {
+    "title": ".so Domain Price and Registration Guide (2027)",
+    "summary": "Local registrar prices, renewal costs, eligibility rules and what to check before registering.",
+    "url": "/articles/en/article-so-domain-registration-guide",
+    "category": "guides",
+    "label": "DOMAIN GUIDE",
+    "color": "alt1",
+    "info": "Dec 2026 · 5 min read · 🌍 EN/SO",
+    "button": "Read article →"
+  },
+  {
     "title": "How to choose a Wi-Fi router for your home or small office",
     "summary": "What to look for, and one Wi-Fi 6 option to consider.",
     "url": "/articles/en/article-choose-wifi-router",
