@@ -1,6 +1,16 @@
 // To publish: copy one { ... } block, paste it at the TOP, and edit it.
 window.ARTICLES = [
   {
+    "title": "I Built a Bilingual English–Somali Website with Bluehost AI Builder",
+    "summary": "I tested whether Bluehost AI Builder can create a website in English and Somali, and what I had to fix.",
+    "url": "/articles/en/article-bluehost-ai-builder",
+    "category": "hosting",
+    "label": "HOSTING",
+    "color": "",
+    "info": "Dec 2026 · 6 min read",
+    "button": "Read article →"
+  },
+  {
     "title": ".so Domain Price and Registration Guide (2027)",
     "summary": "Local registrar prices, renewal costs, eligibility rules and what to check before registering.",
     "url": "/articles/en/article-so-domain-registration-guide",
